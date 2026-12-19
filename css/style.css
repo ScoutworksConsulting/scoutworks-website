@@ -1566,25 +1566,6 @@ footer a:focus-visible {
     }
 }
 
-.logo {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
-}
-
-.logo-email {
-    font-size: 0.55rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    color: #D6A35D;
-    text-decoration: none;
-    text-transform: none;
-}
-
-.logo-email:hover {
-    color: #E9E4D8;
-}
 
 /* Header logo and email layout */
 .site-header .logo {
