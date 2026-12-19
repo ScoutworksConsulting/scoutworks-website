@@ -1585,3 +1585,34 @@ footer a:focus-visible {
 .logo-email:hover {
     color: #E9E4D8;
 }
+
+/* Header logo and email layout */
+.site-header .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 3px;
+}
+
+.site-header .logo .logo-name {
+    display: block;
+    color: #E9E4D8;
+    text-decoration: none;
+}
+
+.site-header .logo .logo-email {
+    display: block;
+    color: #D6A35D;
+    font-size: 0.55rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    text-decoration: none;
+    text-transform: none;
+    white-space: nowrap;
+}
+
+.site-header .logo .logo-email:hover {
+    color: #E9E4D8;
+}
